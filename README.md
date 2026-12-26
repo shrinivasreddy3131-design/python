@@ -130,6 +130,65 @@ My goal is to solve coding problems consistently, strengthen my Data Structures 
 **Shrinivas Reddy**
 
 GitHub: [shrinivasreddy3131-design](https://github.com/shrinivasreddy3131-design)
+# 👋 Hi, I'm Shrinivas Jainapur
+
+### 🤖 AI & Data Science Student | Aspiring Software Engineer
+
+💻 Python | Java | SQL | Data Structures & Algorithms  
+🚀 Building real-world projects and improving my coding skills every day.  
+🎯 Passionate about Artificial Intelligence, Software Development and Problem Solving.
+
+---
+
+## 👨‍💻 About Me
+
+- 🎓 AI & Data Science Engineering Student.
+- 💻 Practicing Python, Java and SQL.
+- 🧠 Learning Data Structures and Algorithms.
+- 🚀 Developing AI and Machine Learning projects.
+- 📚 Solving LeetCode problems regularly.
+- 🎯 Aspiring Software Engineer.
+
+---
+
+## 🛠️ Technical Skills
+
+- **Programming:** Python, Java, SQL
+- **Core Concepts:** Data Structures, Algorithms, OOP
+- **Areas of Interest:** Artificial Intelligence, Machine Learning, Data Science
+- **Tools:** Git, GitHub, VS Code
+
+---
+
+## 📂 My Repositories
+
+- 🐍 [Python Daily Coding Practice](https://github.com/shrinivasreddy3131-design/python)
+- 🤖 [AI & Data Science Projects](https://github.com/shrinivasreddy3131-design/github-coding)
+
+---
+
+## 🏆 Coding Profiles
+
+- 💻 [LeetCode](https://leetcode.com/u/shrinivaas_31/)
+- 🔗 [LinkedIn](https://www.linkedin.com/in/shrinivas-jainapur-1a903339a/)
+
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shrinivasreddy3131-design&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=shrinivasreddy3131-design&layout=compact&theme=tokyonight)
+
+---
+
+## 🎯 My Goal
+
+To become a skilled Software Engineer by building practical projects, strengthening problem-solving skills and continuously learning new technologies.
+
+---
+
+### ⭐ "Consistency is the key to success!"
 
 ---
 
